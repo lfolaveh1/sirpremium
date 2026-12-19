@@ -1,0 +1,16 @@
+HTTP/1.1 405 Method Not Allowed
+Date: Tue, 17 Nov 2026 23:20:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Allow: GET, HEAD
+Cache-Control: no-cache, private
+Set-Cookie: XSRF-TOKEN=eyJpdiI6IlZJWG9aR2Jnald1NGtwZHQzM0lvK1E9PSIsInZhbHVlIjoiakx3MzJ2ZHNjMXVCTWpYQmcvMFhsb1ZOOGczVjBMYkxVRzllb1N6emRDVW11aENFYmttVUo0WUVMcmY2UTJrd0Y2cmh3VzVvZHNyT1NrbmhnN3NPVHFWN2diL1JsZ255OE9qMEdUWlBPZE5XY29OQ2FhMks2bFpTQUplMGlyWmwiLCJtYWMiOiIyNTRhNmE2NmI0NDcwOWM0ZGFiNjY4NDA2NTE0NzNhZjRmYTMzYTI4NjJiMzE3ZGIyZTkyZmQ3ZTFkMTZiYTBhIiwidGFnIjoiIn0%3D; expires=Wed, 17 Nov 2027 23:20:26 GMT; Max-Age=31536000; path=/; samesite=lax
+Set-Cookie: sirpremium_session=eyJpdiI6IklYbXMwV2VldjJEK25KUlJoeUFLdVE9PSIsInZhbHVlIjoicnl2Q3FSamc4eXpjTFJYNWFvaXdLOG5JTkpDUXhmZnlaY2lmWmx0WUZvTCtCaEJpZWJKU1BldjFnQXNxdi9PV21kd005ZG5BcnJIcFlzckFHaGpYZjQ2QjQ5d2VoaU00eWpJa1Y4MmF4UkxGWlpSbGZ4OTFxR2FRYmdXa2hYNmYiLCJtYWMiOiIzMDBiODY4Y2JhMDYwNzEzNTFiYWY3NjhhNDEwNGNmMTg4OGE5OWExOTIyZmQxMzc5NmE0YjA0MjM0ZmNmZDcwIiwidGFnIjoiIn0%3D; expires=Wed, 17 Nov 2027 23:20:26 GMT; Max-Age=31536000; path=/; httponly; samesite=lax
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YFGrhzFsXAAj3AfRiUMbVHRI2TQ3lS85rhWrh%2BlmadqlfxA%2BCd3NNk4yOuNSWw6gkrlcfeXNVllxIkNzJSq6BqLO3xx0kqJIVXSp%2B0uJOQLT5%2FoSPqJa8JqSPcssqKUFrcuuFb5%2FrN0%3D"}]}
+CF-RAY: a5c2774cafa9a542-MIA
+alt-svc: h3=":443"; ma=86400
+

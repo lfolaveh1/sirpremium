@@ -1,0 +1,27 @@
+{
+    "name":  "promo_recarga_50",
+    "language":  "es",
+    "category":  "MARKETING",
+    "components":  [
+                       {
+                           "type":  "HEADER",
+                           "format":  "TEXT",
+                           "text":  "SirPremium"
+                       },
+                       {
+                           "type":  "BODY",
+                           "text":  "Hola {{1}}, por estos días tenemos promo: recarga y te regalamos el 50% de lo que recargues, abonado directo a tu saldo. Es solo por tiempo limitado, así que aprovecha. Abre el menú del bot y toca Recargar antes de que se acabe.",
+                           "example":  {
+                                           "body_text":  [
+                                                             [
+                                                                 "Andrés"
+                                                             ]
+                                                         ]
+                                       }
+                       },
+                       {
+                           "type":  "FOOTER",
+                           "text":  "SirPremium"
+                       }
+                   ]
+}
